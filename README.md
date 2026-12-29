@@ -19,6 +19,9 @@
 | 技术美术 | 高低模、贴图、PBR 检查、骨骼与 Unity 导入 |
 
 ## 项目展示
+
+<img src="./assets/environment-overview.jpg" width="100%" alt="场景资产实机概览">
+
 围绕游戏与影像研发积累的原创资产及制作过程。公开文件按角色、动物、怪物组件、场景等分类；已通过选择的高模原件不等于已经完成实时低模、骨骼绑定或引擎验收。
 
 [查看公开模型下载与版本说明](https://github.com/Brambleaaaaaa/3d-art-showcase/releases)
