@@ -5,6 +5,8 @@
 
 [![Blender](https://img.shields.io/badge/Blender-3D%20Production-d98449)](#制作方向) [![Tripo](https://img.shields.io/badge/Tripo-Asset%20Workflow-597ca2)](#制作方向) [![Unity](https://img.shields.io/badge/Unity-Runtime-55645f)](#制作方向)
 
+<img src="./assets/character-overview.jpg" width="100%" alt="角色与怪物建模概览">
+
 </div>
 
 ## 制作方向
